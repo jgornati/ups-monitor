@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "UPS",
+    "slug": "ups-temp-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.upstemp.app"
+    },
+    "plugins": [
+      [
+        "react-native-android-widget",
+        {
+          "widgets": [
+            {
+              "name": "Ups",
+              "label": "Temperatura UPS",
+              "description": "Temperatura de la UPS y las últimas 6 horas",
+              "minWidth": "110dp",
+              "minHeight": "40dp",
+              "targetCellWidth": 3,
+              "targetCellHeight": 2,
+              "resizeMode": "horizontal|vertical",
+              "updatePeriodMillis": 1800000
+            }
+          ]
+        }
+      ]
+    ],
+    "platforms": [
+      "android"
+    ],
+    "backgroundColor": "#0f172a",
+    "extra": {
+      "eas": {
+        "projectId": "a902453c-adc0-4b28-88b8-ea55b299e363"
+      }
+    }
+  }
+}
