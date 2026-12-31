@@ -32,9 +32,9 @@ flowchart LR
 Adentro de una UPS hay 220 V, y sigue habiendo tensión con el equipo desenchufado.
 
 - Antes de abrirla: apagarla, desenchufarla, desconectar la batería y esperar unos minutos.
-- **No alimentar la placa con los 5 V internos de la UPS ni con su batería.** Pueden no estar
-  aislados de la red aunque el tester marque 5 V. Usar un cargador USB común, enchufado a una
-  salida con respaldo.
+- **No dar por seguros los 5 V internos de la UPS.** Pueden no estar aislados de la red aunque el
+  tester marque 5 V. Ver [Alimentación](#alimentación).
+- Nunca alimentar la placa directo de la batería de la UPS.
 - El sensor va aislado, contra el costado de la batería y lejos de los bornes y de los 220 V.
 - No conectar el USB y el pin `VBUS` de la placa a la vez.
 
@@ -45,7 +45,8 @@ Esto es un proyecto casero: no reemplaza las protecciones de la UPS.
 - [Waveshare ESP32-S3-LCD-1.47B](https://www.waveshare.com/esp32-s3-lcd-1.47b.htm) (la de USB-C)
 - Sensor DS18B20, mejor si es el encapsulado con cable
 - Resistencia de 4,7 kΩ (con 2,7 kΩ también anda)
-- Cargador USB de 5 V y cable USB-C de datos
+- Cable USB-C de datos, para la primera carga
+- 5 V para alimentarla (ver [Alimentación](#alimentación))
 
 > La 1.47 sin B es otra placa: ahí la luz de la pantalla está en el GPIO 48 y no en el 46.
 > Se cambia en `placa/include/display.h`.
@@ -64,6 +65,21 @@ mal conectado, la pantalla dice qué revisar.
 <p align="center">
   <img src="docs/sensor.jpg" width="480" alt="La placa con el sensor DS18B20 conectado, antes de cerrar el frente de la UPS">
 </p>
+
+## Alimentación
+
+Lo más simple y seguro es un cargador USB común, enchufado a una salida con respaldo.
+
+En la UPS de las fotos, una APC BX1600MI-AR, la placa toma los 5 V de la plaquita de los LED del
+frente, por los pines `VBUS` y `GND`. Antes se comprobó con el tester que ese GND no está unido a
+los 220 V. Si querés hacerlo así:
+
+- **Medilo en la tuya**, aunque sea el mismo modelo, con la UPS desenchufada y la batería
+  desconectada. Que no haya continuidad es buena señal, pero no garantiza que esté aislado.
+- **No conectes la placa a una computadora** mientras esté alimentada de ahí. Para eso está la
+  carga por WiFi.
+- Esos 5 V están pensados para unos LED. Si la placa se reinicia sola o la UPS hace algo raro,
+  pasala a un cargador.
 
 ## Instalación
 
