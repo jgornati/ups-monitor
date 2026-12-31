@@ -72,7 +72,16 @@ Lo más simple y seguro es un cargador USB común, enchufado a una salida con re
 
 En la UPS de las fotos, una APC BX1600MI-AR, la placa toma los 5 V de la plaquita de los LED del
 frente, por los pines `VBUS` y `GND`. Antes se comprobó con el tester que ese GND no está unido a
-los 220 V. Si querés hacerlo así:
+los 220 V.
+
+<p align="center">
+  <img src="docs/frente-abierto.jpg" height="330" alt="Frente de la UPS abierto, con la placa y el sensor conectados a la plaquita de los LED">
+  &nbsp;
+  <img src="docs/pines-5v.jpg" height="330" alt="Detalle de los pines de la plaquita de los LED con los cables soldados">
+</p>
+<p align="center"><em>Los cables soldados a la plaquita de los LED: negro a GND y rojo a 5 V.</em></p>
+
+Si querés hacerlo así:
 
 - **Medilo en la tuya**, aunque sea el mismo modelo, con la UPS desenchufada y la batería
   desconectada. Que no haya continuidad es buena señal, pero no garantiza que esté aislado.
