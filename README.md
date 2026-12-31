@@ -5,9 +5,9 @@ pantallita, avisa por Discord cuando se calienta y guarda todo en una planilla d
 que se ve desde una app de Android con widget.
 
 <p align="center">
-  <img src="docs/ups.jpg" height="420" alt="UPS APC con la pantallita en el frente, mostrando 27,3 °C y el gráfico">
+  <img src="docs/ups.jpg" height="520" alt="UPS APC con la pantallita en el frente, mostrando 27,3 °C y el gráfico">
   &nbsp;
-  <img src="docs/widget.jpg" height="420" alt="Widget de Android con la temperatura de la UPS y el gráfico">
+  <img src="docs/widget.jpg" height="520" alt="Pantalla de inicio de Android con el widget de temperatura de la UPS">
 </p>
 
 ```mermaid
