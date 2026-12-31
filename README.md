@@ -10,6 +10,37 @@ que se ve desde una app de Android con widget.
   <img src="docs/inicio-android.jpg" height="520" alt="Pantalla de inicio de Android con el widget de temperatura de la UPS">
 </p>
 
+## La historia
+
+Una **UPS** es esa caja que se enchufa entre la pared y la computadora o el router, y que mantiene
+todo prendido cuando se corta la luz. Adentro tiene una batería, parecida a la de un auto pero más
+chica.
+
+La mía estuvo a punto de explotar. Es esta:
+
+<p align="center">
+  <img src="docs/bateria.gif" width="270" alt="Batería de UPS hinchada y con la caja rajada">
+</p>
+<p align="center"><em>Hinchada y con la caja rajada.</em></p>
+
+Con los años o con el calor, estas baterías se hinchan, se rajan y pueden largar ácido y gases que
+se prenden fuego. La etiqueta lo dice: riesgo de incendio y explosión, no calentar a más de 40 °C.
+El problema es que están encerradas adentro de la caja, así que **nadie se entera hasta que es tarde**.
+
+Por eso le puse un termómetro adentro:
+
+- Una pantallita en el frente muestra a cuántos grados está.
+- Si se calienta de más, me llega un mensaje al celular.
+- La puedo mirar desde el teléfono cuando quiera, aunque no esté en casa.
+
+Es como tomarle la fiebre a alguien: no cura nada, pero avisa a tiempo para hacer algo. Y no
+reemplaza mirarla, porque una batería también se puede hinchar sin calentarse mucho. Si la tuya
+tiene más de tres o cuatro años, hacela revisar.
+
+**De acá para abajo es para quien quiera armarse uno.**
+
+## Cómo funciona
+
 ```mermaid
 flowchart LR
   S[Sensor DS18B20] --> P[Placa ESP32-S3<br>con pantalla]
