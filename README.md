@@ -4,6 +4,12 @@ Un termómetro que vive adentro de la UPS: muestra la temperatura y un gráfico 
 pantallita, avisa por Discord cuando se calienta y guarda todo en una planilla de Google
 que se ve desde una app de Android con widget.
 
+<p align="center">
+  <img src="docs/ups.jpg" height="420" alt="UPS APC con la pantallita en el frente, mostrando 27,3 °C y el gráfico">
+  &nbsp;
+  <img src="docs/widget.jpg" height="420" alt="Widget de Android con la temperatura de la UPS y el gráfico">
+</p>
+
 ```mermaid
 flowchart LR
   S[Sensor DS18B20] --> P[Placa ESP32-S3<br>con pantalla]
@@ -54,6 +60,10 @@ Esto es un proyecto casero: no reemplaza las protecciones de la UPS.
 
 La resistencia va entre `IO2` y `3V3`. Los colores pueden variar según el sensor. Si algo está
 mal conectado, la pantalla dice qué revisar.
+
+<p align="center">
+  <img src="docs/sensor.jpg" width="480" alt="La placa con el sensor DS18B20 conectado, antes de cerrar el frente de la UPS">
+</p>
 
 ## Instalación
 
